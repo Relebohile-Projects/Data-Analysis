@@ -1,0 +1,1 @@
+Each folder contains the code used to clean, process, and analyze the respective datasets, along with the datasets themselves. To ensure the scripts run correctly, all data files must be downloaded into the working directory before execution.
